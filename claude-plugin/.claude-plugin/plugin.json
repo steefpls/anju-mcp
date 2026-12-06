@@ -8,7 +8,7 @@
   "repository": "https://github.com/steefpls/anju-mcp",
   "license": "MIT",
   "keywords": ["singapore", "property", "real-estate", "hdb", "condo", "rental", "mrt", "commute"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://anjuspace.com/privacy",
   "termsOfServiceUrl": "https://anjuspace.com/terms",
   "documentationUrl": "https://anjuspace.com/help/mcp",
