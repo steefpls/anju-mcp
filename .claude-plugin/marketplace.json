@@ -1,0 +1,18 @@
+{
+  "name": "anju",
+  "owner": { "name": "Shark Bunny Studio Pte. Ltd.", "email": "support@anjuspace.com" },
+  "metadata": {
+    "description": "ANJU's Singapore property search for Claude: one plugin with ANJU's skill and its public connector.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "anju",
+      "source": "./claude-plugin",
+      "description": "Search, compare and check Singapore homes for sale and for rent on ANJU (anjuspace.com).",
+      "version": "1.0.0",
+      "category": "productivity",
+      "homepage": "https://anjuspace.com/help/mcp"
+    }
+  ]
+}

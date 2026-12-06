@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.anjuspace/property-search",
+  "title": "ANJU Singapore Property Search",
+  "description": "Search and compare Singapore HDB, condo, EC and landed homes for sale or rent on ANJU. Read-only.",
+  "version": "1.0.0",
+  "websiteUrl": "https://anjuspace.com/help/mcp",
+  "repository": {
+    "url": "https://github.com/steefpls/anju-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/steefpls/anju-mcp/main/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://anjuspace.com/api/mcp"
+    }
+  ]
+}

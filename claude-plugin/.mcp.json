@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "anju": {
+      "type": "http",
+      "url": "https://anjuspace.com/api/mcp"
+    }
+  }
+}

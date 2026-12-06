@@ -1,0 +1,16 @@
+{
+  "name": "anju",
+  "displayName": "ANJU Singapore Property Search",
+  "version": "1.0.0",
+  "description": "Search, compare and check Singapore homes for sale and for rent on ANJU (anjuspace.com) from a conversation: HDB flats, condos, executive condos and landed houses. Teaches Claude to set ANJU's search filters from your request (plain-words search only when the filters can't express it), show how ANJU read it, and use ANJU's tools to compare homes, check HDB price history, what's nearby and commute times.",
+  "author": { "name": "Shark Bunny Studio Pte. Ltd.", "url": "https://anjuspace.com", "email": "support@anjuspace.com" },
+  "homepage": "https://anjuspace.com/help/mcp",
+  "repository": "https://github.com/steefpls/anju-mcp",
+  "license": "MIT",
+  "keywords": ["singapore", "property", "real-estate", "hdb", "condo", "rental", "mrt", "commute"],
+  "icon": "./icon.png",
+  "privacyPolicyUrl": "https://anjuspace.com/privacy",
+  "termsOfServiceUrl": "https://anjuspace.com/terms",
+  "documentationUrl": "https://anjuspace.com/help/mcp",
+  "supportUrl": "https://anjuspace.com/help/mcp"
+}
