@@ -1,6 +1,6 @@
 ---
 name: anju-property-search
-description: Searches ANJU (anjuspace.com) for Singapore homes to buy or rent (HDB flats, condos, executive condos, landed houses) and helps the user decide between them. Sets ANJU's search filters from the user's words first and uses the plain-words search only when the filters cannot express the request. Use when the user wants to find, shortlist or compare homes in Singapore, or asks about HDB resale prices, what is near a home, or commute time. Singapore and ANJU's own listings only.
+description: Searches ANJU (anjuspace.com) for Singapore homes to buy or rent (HDB flats, condos, executive condos, landed houses) and helps the user decide between them. Sets ANJU's search filters from the user's request first and uses the plain-words search only when the filters cannot express the request. Use when the user wants to find, shortlist or compare homes in Singapore, or asks about HDB resale prices, what is near a home, or commute time. Singapore and ANJU's own listings only.
 ---
 
 # ANJU property search (Singapore)
@@ -39,7 +39,7 @@ Use `search_listings` whenever the request can be expressed in its filters, whic
 
 ## 2. Plain words only when the filters cannot say it
 
-Use `search_listings_natural_language` only when the request cannot be expressed in the filters: "not" something, price per sqft, bathrooms, furnishing, pets or cooking, several places at once, or a request too vague to set filters for. Pass the user's own words verbatim in `query`, in their language, with `mode`. Do not paraphrase or add criteria. Its reply includes `as_filters`; to change one thing afterwards, edit `as_filters.arguments` and call `search_listings`.
+Use `search_listings_natural_language` only when the request cannot be expressed in the filters: "not" something, price per sqft, bathrooms, furnishing, pets or cooking, several places at once, or a request too vague to set filters for. In `query`, describe the home the user wants as a short plain-language search description: keep every criterion they gave (place, budget, size, type, must-haves, deal-breakers) and add none, in any language, with `mode`. Its reply includes `as_filters`; to change one thing afterwards, edit `as_filters.arguments` and call `search_listings`.
 
 ## 3. Show how ANJU read the request
 
