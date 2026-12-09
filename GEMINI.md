@@ -5,7 +5,7 @@ The `anju` MCP server searches the Singapore homes listed on ANJU (anjuspace.com
 ## Which tool
 
 - First, whenever the request fits its filters (most requests): `search_listings`. Set only what the user said: `property_types` HDB/Condo/EC/Landed, `hdb_flat_types` like `4 Room`, `flat_models`, `towns`, `districts` `D01`-`D28`, `near_place` (a station, school, mall, landmark, address or postal code, with `radius_km`), `inside_place` (a neighbourhood), `near_categories` (e.g. `primary-school`), `min_price_sgd`/`max_price_sgd` as full SGD for a sale and monthly SGD for a rental, bedrooms, size, MRT walk, lease, floor, `room_types` for a room rental, `sort`. Put what the user only prefers in `would_like`: it ranks and never hides a home. No model call.
-- When unsure how to set the filters, or the request is fuzzy or full of trade-offs: `search_listings_natural_language` with `query` set to their sentence **verbatim** (English or Chinese; do not paraphrase or translate) and `mode` `buy` or `rent`. Its `as_filters` is the same reading as `search_listings` arguments, for any change afterwards.
+- When unsure how to set the filters, or the request is fuzzy or full of trade-offs: `search_listings_natural_language` with `query` set to a short plain-language description of the home wanted (every criterion the user gave, none added; English or Chinese) and `mode` `buy` or `rent`. Its `as_filters` is the same reading as `search_listings` arguments, for any change afterwards.
 - One home in full: `get_listing` with the `id` or `url` from a result.
 - Two or three homes side by side: `compare_listings` with `listings`.
 - Is an HDB asking price fair, recent resale prices: `hdb_price_history` (HDB only; data.gov.sg).
