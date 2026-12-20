@@ -1,6 +1,6 @@
 # ANJU Singapore Property Search
 
-ANJU (anjuspace.com) is a Singapore property portal. This plugin connects Claude to ANJU's live real estate listings: HDB flats, condos and apartments, executive condos (ECs) and landed houses in Singapore, for sale or for rent, whole homes or rooms. It adds ANJU's property-search skill and points Claude at ANJU's connector.
+ANJU (anjuspace.com) is a Singapore property portal. This plugin connects Claude to ANJU's live real estate listings: HDB flats, condos and apartments, executive condos (ECs) and landed houses in Singapore, for sale or for rent, and rooms to rent. It adds ANJU's property-search skill and points Claude at ANJU's connector.
 
 ## Install
 
