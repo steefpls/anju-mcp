@@ -1,11 +1,11 @@
 ---
 name: anju-property-search
-description: Searches ANJU (anjuspace.com) for Singapore homes to buy or rent (HDB flats, condos, executive condos, landed houses) and helps the user decide between them. Sets ANJU's search filters from the user's request first and uses the plain-words search only when the filters cannot express the request. Use when the user wants to find, shortlist or compare homes in Singapore, or asks about HDB resale prices, what is near a home, or commute time. Singapore and ANJU's own listings only.
+description: Searches ANJU (anjuspace.com) for Singapore property to buy or rent (HDB flats, condos and apartments, executive condos, landed houses, rooms for rent) and helps the user decide between them. Sets ANJU's search filters from the user's request first and uses the plain-words search only when the filters cannot express the request. Use when the user wants to find, shortlist or compare homes, flats or apartments in Singapore, or asks about HDB resale prices, homes near an MRT station or school, what is near a home, or commute time. Singapore and ANJU's own listings only.
 ---
 
 # ANJU property search (Singapore)
 
-ANJU's connector has seven read-only tools over ANJU's live Singapore listings. Searching: `search_listings` (filters) and `search_listings_natural_language` (plain words). Deciding: `get_listing`, `compare_listings`, `hdb_price_history`, `explore_area`, `commute_time`. The user's explicit instructions take priority over this guidance.
+ANJU's connector has seven read-only tools over ANJU's live Singapore listings that need no sign-in. Searching: `search_listings` (filters) and `search_listings_natural_language` (plain words). Deciding: `get_listing`, `compare_listings`, `hdb_price_history`, `explore_area`, `commute_time`. With the user's ANJU sign-in it also has tools for their shortlist, one saved search for homes for sale, and enquiries or viewing requests to a listing's agent; an enquiry or viewing request is sent only after the user says yes to its preview. The user's explicit instructions take priority over this guidance.
 
 ## 1. Search with filters first
 

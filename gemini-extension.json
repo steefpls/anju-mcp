@@ -1,12 +1,12 @@
 {
   "name": "anju-singapore-property",
-  "version": "1.0.1",
-  "description": "Search, compare and check Singapore HDB, condo, EC and landed homes for sale and rent on ANJU (anjuspace.com). Read-only, no login.",
+  "version": "1.0.2",
+  "description": "Singapore property search on ANJU (anjuspace.com): find and compare HDB, condo, EC and landed homes to buy or rent, with HDB resale prices, MRT, schools and commute times. Searching needs no login.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "anju": {
       "httpUrl": "https://anjuspace.com/api/mcp",
-      "description": "ANJU Singapore property search (read-only)",
+      "description": "ANJU Singapore property search",
       "timeout": 30000
     }
   }
