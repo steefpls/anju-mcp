@@ -1,6 +1,6 @@
 # ANJU Singapore property search
 
-The `anju` MCP server searches the Singapore homes listed on ANJU (anjuspace.com), for sale and for rent: HDB flats, condos, executive condos (EC) and landed houses. All seven tools are read-only and need no sign-in. Singapore only, ANJU's own listings only.
+The `anju` MCP server searches the Singapore homes listed on ANJU (anjuspace.com), for sale and for rent: HDB flats, condos, executive condos (EC) and landed houses. The seven search tools are read-only and need no sign-in; the shortlist, saved-search and enquiry tools need the user's ANJU sign-in. Singapore only, ANJU's own listings only.
 
 ## Which tool
 
